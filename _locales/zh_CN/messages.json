@@ -1,0 +1,41 @@
+{
+  "extensionName": {
+    "message": "ChatGPT \u5bf9\u8bdd\u4e66\u7b7e\u4fa7\u680f"
+  },
+  "extensionDescription": {
+    "message": "\u5728 ChatGPT \u5bf9\u8bdd\u9875\u9762\u53f3\u4fa7\u6dfb\u52a0\u53ef\u6298\u53e0\u4e66\u7b7e\u4fa7\u680f\uff0c\u5e2e\u52a9\u4f60\u5feb\u901f\u5b9a\u4f4d\u6bcf\u4e00\u8f6e\u4e0a\u4e0b\u6587\u3002"
+  },
+  "sidebarTitle": {
+    "message": "\u5bf9\u8bdd\u4e66\u7b7e"
+  },
+  "sidebarSubtitle": {
+    "message": "\u5feb\u901f\u5b9a\u4f4d\u6bcf\u4e00\u8f6e\u63d0\u95ee\u4e0e\u56de\u590d"
+  },
+  "collapseSidebar": {
+    "message": "\u6298\u53e0\u5bf9\u8bdd\u4e66\u7b7e\u4fa7\u680f"
+  },
+  "expandSidebar": {
+    "message": "\u5c55\u5f00\u5bf9\u8bdd\u4e66\u7b7e\u4fa7\u680f"
+  },
+  "turnCount": {
+    "message": "\u5171 $1 \u8f6e"
+  },
+  "detectingConversation": {
+    "message": "\u6b63\u5728\u8bc6\u522b\u5f53\u524d\u5bf9\u8bdd\u5185\u5bb9..."
+  },
+  "noCompleteTurns": {
+    "message": "\u6682\u672a\u8bc6\u522b\u5230\u5b8c\u6574\u95ee\u7b54\uff0c\u4fa7\u680f\u4f1a\u81ea\u52a8\u5237\u65b0\u3002"
+  },
+  "myPromptLabel": {
+    "message": "\u6211\u7684\u63d0\u95ee"
+  },
+  "gptReplyLabel": {
+    "message": "GPT \u56de\u590d"
+  },
+  "userMessageNotDetected": {
+    "message": "\u672a\u8bc6\u522b\u5230\u63d0\u95ee\u5185\u5bb9"
+  },
+  "waitingForReply": {
+    "message": "\u7b49\u5f85\u56de\u590d\u4e2d..."
+  }
+}

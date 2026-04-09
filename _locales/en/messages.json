@@ -1,0 +1,41 @@
+{
+  "extensionName": {
+    "message": "ChatGPT Conversation Bookmark Sidebar"
+  },
+  "extensionDescription": {
+    "message": "Adds a collapsible bookmark sidebar on ChatGPT pages for quickly navigating conversation turns."
+  },
+  "sidebarTitle": {
+    "message": "Conversation Marks"
+  },
+  "sidebarSubtitle": {
+    "message": "Quickly jump to each prompt and reply turn"
+  },
+  "collapseSidebar": {
+    "message": "Collapse conversation bookmark sidebar"
+  },
+  "expandSidebar": {
+    "message": "Expand conversation bookmark sidebar"
+  },
+  "turnCount": {
+    "message": "$1 turns"
+  },
+  "detectingConversation": {
+    "message": "Detecting conversation content..."
+  },
+  "noCompleteTurns": {
+    "message": "No complete question and answer turns are available yet. The sidebar will refresh automatically."
+  },
+  "myPromptLabel": {
+    "message": "My prompt"
+  },
+  "gptReplyLabel": {
+    "message": "GPT reply"
+  },
+  "userMessageNotDetected": {
+    "message": "User message not detected"
+  },
+  "waitingForReply": {
+    "message": "Waiting for reply..."
+  }
+}

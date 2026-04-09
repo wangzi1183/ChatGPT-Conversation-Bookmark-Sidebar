@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+
+# Dependency and build output
+node_modules/
+dist/
+release/
+
+# Extension packaging artifacts
+*.crx
+*.pem
+*.zip
